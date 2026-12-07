@@ -1,5 +1,15 @@
 # Programación en Finanzas — FIN443, UAI 2026
 
+## Examen E3 · Parte B — empezar aquí
+
+**[ABRIR LEEME: instalación y ejecución del examen](https://github.com/diego19876/FIN-443-Diego-Martinez/blob/entrega-e3-parte-b/LEEME.md)**
+
+**[Ver todos los archivos de la entrega E3 Parte B](https://github.com/diego19876/FIN-443-Diego-Martinez/tree/entrega-e3-parte-b)** · [Acceso desde la raíz](LEEME.md)
+
+La entrega está en la rama `entrega-e3-parte-b`. Para ejecutar el examen, descarga o clona esa rama completa y sigue su LEEME. Los datos del curso se mantienen fuera del repositorio.
+
+---
+
 Este es mi repositorio de FIN443. Aquí reúno mi código, las pautas del profesor y mis avances semanales.
 Repositorio de GitHub: https://github.com/diego19876/FIN-443-Diego-Martinez.
 El repositorio reúne las piezas de los desafíos semanales. El lector del Desafío 4 es la base de datos y retornos para los desafíos 5 y 6.

@@ -245,3 +245,12 @@ Codex revisó las instrucciones, la bitácora de D2–D5, las revisiones con pau
 Se reforzaron la distinción entre pruebas equivalentes y prueba pública literal, la independencia del lector y del cálculo de métricas, la interpretación explícita de parámetros ambiguos sin selección por desempeño, la trazabilidad por aparición numérica, el alcance de las pruebas de invariancia y las dependencias de una corrección en documentos y paquetes. Se añadieron reglas para conservar cambios remotos, omitir información sensible en versiones públicas y distinguir una publicación por conexión GitHub de una sincronización del Git local.
 
 La ampliación identifica aprendizajes ya documentados y reglas nuevas incorporadas hoy; no afirma que todas se hubieran aplicado desde el comienzo. El prompt histórico del D5 se comparó antes y después: contenido idéntico. Se comprobaron estructura y ausencia de secciones nuevas duplicadas. No se modificaron programas, datos, contratos financieros ni cifras de entrega; no fue necesario repetir pruebas financieras. El envío del correo del Bloque 1 sigue sin realizarse.
+
+
+## Acceso inmediato al LEEME del examen E3 Parte B — 07-12-2026
+
+**Solicitud (resumen).** Localizar el repositorio del examen E3 Parte B y facilitar el acceso al LEEME desde la raíz y la portada, preservando código, archivos y versión de entrega, sin publicar datos del curso.
+
+**Contribución de Codex.** Revisó las ramas y sus árboles mediante la conexión GitHub. La rama `entrega-e3-parte-b` ya contenía `LEEME.md` en su raíz. Se añadió en `main` un `LEEME.md` de acceso a las instrucciones originales y un bloque destacado al principio del README, conservando todo su contenido previo. Se indica expresamente que la ejecución requiere la rama completa de entrega.
+
+**Preservación y comprobaciones.** La entrega se conserva en el commit `042d8eb14c4eeab640f44ab9aa334a930a19f01d`, sin modificar la rama, su LEEME ni sus archivos. El cambio de `main` se limita a README, LEEME y esta bitácora. Se revisaron los destinos de los enlaces y la existencia del ejecutable y requisitos. La confirmación de commit y referencias remotas se informa después de publicar y verificarlas. No se repiten cálculos financieros por tratarse de navegación documental. No se suben datos, resultados, identificadores personales ni enlaces privados. No se modifica ningún ZIP ni se confirma envío académico. Se utiliza la conexión GitHub; no se afirma sincronización de un checkout local.
